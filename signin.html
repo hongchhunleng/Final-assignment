@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/images/logo.png" type="image/x-icon" />
+    
+    <!-- CSS Files -->
+     <link rel="stylesheet" href="/css/main.css">
+     <link rel="stylesheet" href="/css/reset.css">
+     <link rel="stylesheet" href="/css/components/header.css">
+     <link rel="stylesheet" href="/css/components/dropdown.css">
+     <link rel="stylesheet" href="/css/components/footer.css">
+     <link rel="stylesheet" href="/css/components/forms.css">    
+    <title>CHHUN LENG® | Premium Apparel</title>
+</head>
+<body>
+        <!-- header  -->
+        <header>
+            <nav class="navbar">
+                <div class="bar">
+                    <div>
+                        <a href="./index.html"><img class="logo" src="/images/logo.png" alt="CHHUN LENG Logo"></a>
+                    </div>
+    
+                    <div>
+                        <ul class="category">
+                            <div class="menu">
+                                <li><a href="./index.html" class="text">Home</a></li>
+                            </div>
+                            <div class="menu">
+                                <li class="menu-item dropdown">
+                                    <a href="/collection.html" class="text">Collections</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="/collection.html" class="text">Standard Issue</a></li>
+                                        <li><a href="/collection.html" class="text">Origins</a></li>
+                                        <li><a href="#" class="text">Moment</a></li>
+                                    </ul>
+                                </li>
+                            </div>
+                            <div class="menu">
+                                <li class="menu-item dropdown">
+                                    <a href="/about.html" class="text">About</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="/about.html" class="text">Brand</a></li>
+                                        <li><a href="/shipping.html" class="text">Shipping</a></li>
+                                    </ul>
+                                </li>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+    
+                <div class="bar">
+                    <div>
+                        <ul class="category">
+                            <div class="menu">
+                                <li><a href="./signin.html" class="text">Sign in</a></li>
+                            </div>
+                        </ul>
+                    </div>
+    
+                    <div>
+                        <a href="/cart.html"><img class="cart" width="30" src="/css/icon/shopping-cart.svg" alt="Shopping Cart"></a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        
+        <main>
+            <section class="auth-section">
+                <div class="auth-container">
+                    <div class="auth-header">
+                        <h1 class="auth-title">Sign in</h1>
+                        <p class="auth-subtitle">Access your CHHUN LENG® | Premium Apparel account</p>
+                    </div>
+                    
+                    <form class="auth-form" action="/index.html" method="GET">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" class="form-input" required >
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-label-row">
+                                <label for="password" class="form-label">Password <span class="required">*</span></label>
+                            </div>
+                            <input type="password" id="password" name="password" class="form-input" required>
+                            <a href="#" class="forgot-password">Forgot your password?</a>
+                        </div>
+                        
+                        <button type="submit" class="auth-button">
+                            <span>Sign in</span>
+                        </button>
+                        
+                        <div class="auth-divider">
+                            <span>or</span>
+                        </div>
+                        
+                        <div class="auth-footer">
+                            <p class="auth-switch">
+                                Don't have an account? <a href="signup.html" class="auth-link">Sign up</a>
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- footer  -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-grid">
+
+                    <div class="footer-column">
+                        <h3 class="footer-title">About</h3>
+                        <div class="footer-content">
+                            <p class="company-name">Build Bright University.</p>
+                            <p class="address">CAMBODIA</p>
+                            <p class="address">Battambang</p>
+                        </div>
+                    </div>
+        
+                    <div class="footer-column">
+                        <h3 class="footer-title">Links</h3>
+                        <div class="footer-links">
+                            <a href="#" class="footer-link">FAQ</a>
+                            <a href="#" class="footer-link">Sustainability</a>
+                            <a href="#" class="footer-link">Shipping</a>
+                            <a href="#" class="footer-link">Cookie policy</a>
+                        </div>
+                    </div>
+        
+                    <div class="footer-column">
+                        <h3 class="footer-title">Contact</h3>
+                        <div class="footer-contact">
+                            <a href="https://www.instagram.com/theleng.io" class="footer-email">https://www.instagram.com/theleng.io</a>
+                        </div>
+                    </div>
+        
+                    <div class="footer-column">
+                        <h3 class="footer-title">Legal</h3>
+                        <div class="footer-links">
+                            <a href="#" class="footer-link">Privacy policy</a>
+                            <a href="#" class="footer-link">Return policy</a>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="footer-bottom">
+                    <div class="footer-copyright">
+                        <p>© Copyright 2006-2025 ChhunlengFX. All rights reserved.</p>
+                        <p class="trademark">One hour of study today saves you ten hours tomorrow.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    
+</body>
+</html>

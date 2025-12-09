@@ -1,0 +1,246 @@
+/* Footer Styles */
+.footer {
+    background-color: var(--color-onyx);
+    padding: 60px 0 30px;
+    margin-top: 80px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-column {
+    margin-bottom: 20px;
+}
+
+.footer-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-cyan);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.company-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-platinum);
+}
+
+.address {
+    font-size: 14px;
+    color: var(--color-slate);
+    line-height: 1.5;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-link {
+    color: var(--color-platinum);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+    padding: 2px 0;
+}
+
+.footer-link:hover {
+    color: var(--color-cyan);
+}
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-email {
+    color: var(--color-platinum);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+    padding: 2px 0;
+}
+
+.footer-email:hover {
+    color: var(--color-cyan);
+}
+
+/* Bottom Copyright Section */
+.footer-bottom {
+    padding-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.footer-copyright {
+    color: var(--color-slate);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.footer-copyright p {
+    margin: 4px 0;
+}
+
+.trademark {
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .footer {
+        padding: 50px 0 25px;
+        margin-top: 60px;
+    }
+
+    .footer-grid {
+        gap: 30px;
+    }
+
+    .footer-title {
+        font-size: 15px;
+        margin-bottom: 16px;
+    }
+
+    .footer-link,
+    .footer-email,
+    .company-name,
+    .address {
+        font-size: 13px;
+    }
+
+    .footer-copyright {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 0 20px;
+    }
+    
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .footer-title {
+        font-size: 14px;
+        margin-bottom: 14px;
+    }
+
+    .footer-content {
+        gap: 6px;
+    }
+
+    .footer-links,
+    .footer-contact {
+        gap: 10px;
+    }
+
+    .company-name,
+    .address,
+    .footer-link,
+    .footer-email {
+        font-size: 13px;
+    }
+
+    .address {
+        line-height: 1.4;
+    }
+    
+    .footer-bottom {
+        padding-top: 30px;
+    }
+
+    .footer-copyright {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 30px 0 16px;
+        margin-top: 40px;
+    }
+
+    .footer-container {
+        padding: 0 12px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+
+    .footer-column {
+        margin-bottom: 10px;
+    }
+
+    .footer-title {
+        font-size: 13px;
+        margin-bottom: 12px;
+        letter-spacing: 0.5px;
+    }
+
+    .footer-content {
+        gap: 5px;
+    }
+
+    .footer-links,
+    .footer-contact {
+        gap: 8px;
+    }
+
+    .company-name {
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .address,
+    .footer-link,
+    .footer-email {
+        font-size: 12px;
+    }
+
+    .address {
+        line-height: 1.3;
+    }
+
+    .footer-bottom {
+        padding-top: 20px;
+    }
+
+    .footer-copyright {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .trademark {
+        font-size: 9px;
+    }
+}

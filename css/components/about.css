@@ -1,0 +1,136 @@
+.about-container {
+    height: 85vh;
+    margin: 0 10%;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    width: 100%;
+}
+
+/* Image  */
+.about-image-section {
+    flex: 0 0 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Text  */
+.about-text-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.about-title {
+    font-family: 'ktr';
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--color-white);
+    margin: 0;
+    text-transform: capitalize;
+}
+
+.about-text {
+    font-family: 'ktr';
+    font-size: 18px;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin: 0;
+    text-align: justify;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .about-container {
+        margin: 0 8%;
+        gap: 60px;
+        padding: 50px 0;
+    }
+
+    .about-content {
+        gap: 60px;
+    }
+
+    .about-image-section {
+        flex: 0 0 350px;
+    }
+
+    .about-title {
+        font-size: 40px;
+    }
+
+    .about-text {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        margin: 0 5%;
+        gap: 40px;
+        padding: 40px 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about-image-section {
+        flex: 0 0 auto;
+        max-width: 100%;
+    }
+
+    .about-image {
+        border-radius: 16px;
+    }
+
+    .about-text-section {
+        gap: 20px;
+    }
+
+    .about-title {
+        font-size: 32px;
+    }
+
+    .about-text {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-container {
+        margin: 0 4%;
+        gap: 30px;
+        padding: 30px 0;
+    }
+
+    .about-title {
+        font-size: 28px;
+    }
+
+    .about-text {
+        font-size: 14px;
+        text-align: left;
+    }
+}

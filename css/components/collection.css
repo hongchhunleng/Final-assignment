@@ -1,0 +1,210 @@
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1%;
+}
+
+.whole-section {
+    margin: 0 10%;
+}
+
+.collection{
+    /* background-color: antiquewhite; */
+    display: flex;
+    padding: 3px 6px 3px;
+    align-items: center;
+    /* margin-left: 10%; */
+    font-weight: 500;
+}
+
+.sort {
+    background-color: var(--color-onyx);
+    padding: 2px 6px 2px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    align-items: center;
+    /* margin-right: 10%; */
+    font-weight: 500;
+    gap: 60px;
+}
+
+.img {
+    margin-top: 7px;
+}
+
+.filter-box {
+    background-color: var(--color-onyx);
+    width: 280px;
+    padding: 7px 15px;
+    border-radius: 8px;
+}
+
+.filter-name {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-title{
+    font-weight: 300;
+}
+
+.filter-img {
+    margin-top: 7px;
+}
+
+.content {
+    display: flex;
+    gap: 2%;
+}
+
+.content-cart{
+    display: flex;
+    justify-content: flex-start;
+    /* allow product cards to wrap to the next row when container is too narrow */
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 80%;
+    /* background-color: aliceblue; */
+}
+
+/* make product cards responsive inside the collection view
+   - allow them to shrink and wrap while keeping a sensible max width */
+.content-cart .product-card {
+    margin-right: 0; /* gap handles spacing now */
+    flex: 0 1 320px; /* don't grow, can shrink, base width 320px */
+    max-width: 320px;
+}
+
+@media (max-width: 900px) {
+    .content {
+        flex-direction: column;
+    }
+
+    .content-cart {
+        width: 100%;
+        gap: 16px;
+    }
+
+    .filter {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .whole-section {
+        margin: 0 8%;
+    }
+
+    .content-cart .product-card {
+        flex: 0 1 280px;
+        max-width: 280px;
+    }
+
+    .sort {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .whole-section {
+        margin: 0 5%;
+    }
+
+    .head {
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 2%;
+    }
+
+    .collection {
+        padding: 2px 4px 2px;
+        font-size: 14px;
+    }
+
+    .sort {
+        gap: 30px;
+        padding: 1px 4px 1px;
+        font-size: 14px;
+    }
+
+    .filter-box {
+        width: 260px;
+        padding: 6px 12px;
+        border-radius: 6px;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .content-cart {
+        width: 100%;
+        gap: 14px;
+    }
+
+    .content-cart .product-card {
+        flex: 0 1 240px;
+        max-width: 240px;
+    }
+}
+
+@media (max-width: 480px) {
+    .whole-section {
+        margin: 0 3%;
+        padding: 0 6px;
+    }
+
+    .head {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .collection {
+        padding: 2px 3px;
+        font-size: 12px;
+        font-weight: 400;
+    }
+
+    .sort {
+        gap: 15px;
+        padding: 2px 3px;
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .filter-box {
+        width: 100%;
+        padding: 5px 10px;
+        border-radius: 4px;
+    }
+
+    .filter-name {
+        gap: 10px;
+    }
+
+    .filter-title {
+        font-size: 12px;
+    }
+
+    .content {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .content-cart {
+        width: 100%;
+        gap: 10px;
+        padding: 0;
+    }
+
+    .content-cart .product-card {
+        flex: 0 1 calc(50% - 5px);
+        max-width: calc(50% - 5px);
+    }
+}

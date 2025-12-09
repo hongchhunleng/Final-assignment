@@ -1,0 +1,134 @@
+/* css/components/header.css */
+:root {
+    --navbar-height: 100px;
+}
+
+.navbar {
+    background-color: var(--color-black);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    height: var(--navbar-height);
+    justify-content: space-between;
+    padding: 0 10px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 6;
+}
+
+.bar {
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0 16px;
+    gap: 16px;
+}
+
+.category {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu {
+    align-items: center;
+    margin: 0 12px;
+}
+
+.menu a {
+    border-radius: 10px;
+    display: block;
+    padding: 8px 16px;
+    transition: background-color 0.2s ease;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    background-color: var(--color-teal);
+}
+
+.logo {
+    display: block;
+    height: 90px;
+    width: auto;
+}
+
+.cart {
+    width: 50px;
+    background-color: var(--color-cyan);
+    display: inline-block;
+    border-radius: 8px;
+    padding: 10px;
+    transition: background-color 0.2s ease;
+}
+
+/* Ensure page content sits below the fixed navbar */
+main {
+    padding-top: var(--navbar-height);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .navbar {
+        height: 90px;
+        --navbar-height: 90px;
+    }
+
+    .logo {
+        height: 80px;
+    }
+
+    .menu a {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: 80px;
+        --navbar-height: 80px;
+        padding: 0 8px;
+    }
+
+    .bar {
+        margin: 0 8px;
+        gap: 10px;
+    }
+
+    .logo {
+        height: 70px;
+    }
+
+    .menu a {
+        font-size: 14px;
+        padding: 4px 8px;
+    }
+
+    .cart {
+        width: 40px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        height: 70px;
+        --navbar-height: 70px;
+    }
+
+    .logo {
+        height: 60px;
+    }
+
+    .menu a {
+        font-size: 12px;
+        padding: 4px 6px;
+    }
+
+    .category {
+        gap: 8px;
+    }
+}

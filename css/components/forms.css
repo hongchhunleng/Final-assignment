@@ -1,0 +1,281 @@
+/* forms.css - Sign In Form Styling */
+
+.auth-section {
+    min-height: calc(90vh - 110px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 440px;
+}
+
+/* Header */
+.auth-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.auth-title {
+    color: var(--color-platinum);
+    font-size: var(--font-2xl);
+    font-weight: 600;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.auth-subtitle {
+    color: var(--color-slate);
+    font-size: var(--font-sm);
+    font-weight: 400;
+}
+
+/* Form Elements */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.form-label {
+    color: var(--color-platinum);
+    font-size: var(--font-sm);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.form-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.forgot-password {
+    color: var(--color-cyan);
+    font-size: var(--font-sm);
+    text-align: end;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: var(--color-graphite);
+    border: 1px solid rgba(219, 219, 219, 0.1);
+    border-radius: 4px;
+    color: var(--color-platinum);
+    font-size: var(--font-md);
+    font-family: 'manrop', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--color-cyan);
+    background-color: var(--color-charcoal);
+    box-shadow: 0 0 0 3px rgba(22, 187, 242, 0.1);
+}
+
+
+/* Button */
+.auth-button {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: var(--color-cyan);
+    color: var(--color-black);
+    border: none;
+    border-radius: 4px;
+    font-size: var(--font-md);
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-button span {
+    position: relative;
+    z-index: 2;
+}
+
+/* Divider */
+.auth-divider {
+    display: flex;
+    align-items: center;
+    margin: 24px 0;
+    color: var(--color-slate);
+    font-size: var(--font-sm);
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: rgba(219, 219, 219, 0.1);
+}
+
+.auth-divider span {
+    padding: 0 16px;
+    letter-spacing: 2px;
+}
+
+/* Footer */
+.auth-footer {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.auth-switch {
+    color: var(--color-slate);
+    font-size: var(--font-md);
+}
+
+.auth-link {
+    color: var(--color-cyan);
+    font-weight: 600;
+    transition: color 0.2s ease;
+    text-decoration: none;
+}
+
+.auth-link:hover {
+    color: var(--color-teal);
+    text-decoration: underline;
+}
+
+/* Add these to your existing forms.css */
+
+/* Form row for side-by-side inputs */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Required field asterisk */
+.required {
+    color: var(--color-cyan);
+    margin-left: 2px;
+}
+
+/* Form hint text */
+.form-hint {
+    color: var(--color-slate);
+    font-size: var(--font-xs);
+    margin-top: 4px;
+    font-style: italic;
+}
+
+/* Custom validation styles */
+.form-input:valid {
+    border-color: rgba(22, 187, 242, 0.3);
+}
+
+.form-input:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: rgba(255, 71, 87, 0.3);
+}
+
+/* Responsive for form row */
+/* Responsive */
+@media (max-width: 1024px) {
+    .auth-container {
+        max-width: 400px;
+    }
+
+    .auth-title {
+        font-size: var(--font-xl);
+    }
+
+    .form-input {
+        padding: 11px 14px;
+        font-size: var(--font-sm);
+    }
+
+    .auth-button {
+        padding: 11px 14px;
+        font-size: var(--font-sm);
+    }
+}
+
+@media (max-width: 768px) {
+    .auth-section {
+        padding: 30px 16px;
+    }
+
+    .auth-container {
+        max-width: 380px;
+    }
+
+    .auth-header {
+        margin-bottom: 32px;
+    }
+
+    .auth-form {
+        gap: 14px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-container {
+        padding: 32px 24px;
+        margin: 0 16px;
+        max-width: 100%;
+    }
+    
+    .auth-title {
+        font-size: var(--font-lg);
+    }
+    
+    .auth-header {
+        margin-bottom: 24px;
+    }
+
+    .auth-form {
+        gap: 12px;
+    }
+    
+    .form-input {
+        padding: 12px 14px;
+        font-size: var(--font-sm);
+    }
+    
+    .auth-button {
+        padding: 14px 12px;
+        font-size: var(--font-sm);
+        margin-top: 6px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .auth-divider {
+        margin: 20px 0;
+        font-size: var(--font-xs);
+    }
+
+    .auth-switch {
+        font-size: var(--font-sm);
+    }
+}
